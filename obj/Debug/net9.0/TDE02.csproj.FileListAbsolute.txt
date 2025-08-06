@@ -1,0 +1,14 @@
+C:\Desenvolvimento Back-End\TDE02\bin\Debug\net9.0\TDE02.exe
+C:\Desenvolvimento Back-End\TDE02\bin\Debug\net9.0\TDE02.deps.json
+C:\Desenvolvimento Back-End\TDE02\bin\Debug\net9.0\TDE02.runtimeconfig.json
+C:\Desenvolvimento Back-End\TDE02\bin\Debug\net9.0\TDE02.dll
+C:\Desenvolvimento Back-End\TDE02\bin\Debug\net9.0\TDE02.pdb
+C:\Desenvolvimento Back-End\TDE02\obj\Debug\net9.0\TDE02.GeneratedMSBuildEditorConfig.editorconfig
+C:\Desenvolvimento Back-End\TDE02\obj\Debug\net9.0\TDE02.AssemblyInfoInputs.cache
+C:\Desenvolvimento Back-End\TDE02\obj\Debug\net9.0\TDE02.AssemblyInfo.cs
+C:\Desenvolvimento Back-End\TDE02\obj\Debug\net9.0\TDE02.csproj.CoreCompileInputs.cache
+C:\Desenvolvimento Back-End\TDE02\obj\Debug\net9.0\TDE02.dll
+C:\Desenvolvimento Back-End\TDE02\obj\Debug\net9.0\refint\TDE02.dll
+C:\Desenvolvimento Back-End\TDE02\obj\Debug\net9.0\TDE02.pdb
+C:\Desenvolvimento Back-End\TDE02\obj\Debug\net9.0\TDE02.genruntimeconfig.cache
+C:\Desenvolvimento Back-End\TDE02\obj\Debug\net9.0\ref\TDE02.dll
